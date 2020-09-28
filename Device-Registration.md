@@ -22,7 +22,7 @@ To register a TFA device, the TRASA mobile app must be installed on the device.
 8. Cloud proxy validates the device ID and forwards the request from mobile app to TRASA server as response to request (3)
 9. TRASA server saves the FCM token ,public key  and device ID in database
 
-![Sequence Diagram](./deg-reg-seq-diagram.png)
+![Sequence Diagram](images/processes/deg-reg-seq-diagram.png)
 
 
 
